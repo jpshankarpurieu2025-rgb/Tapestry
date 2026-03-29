@@ -12,3 +12,8 @@ Project_Guidelines*.pdf
 .vscode/
 *.log
 TectonicOutputs/
+
+# Kept on your machine only (not part of this repo)
+report.tex
+report.pdf
+launch_record.py
