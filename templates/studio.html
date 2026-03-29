@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Studio — Tapestry{% endblock %}
+{% block body %}
+<header class="nav nav--compact">
+  <a href="/" class="logo">← Tapestry</a>
+  <span class="pill">Local recording only</span>
+</header>
+
+<main class="studio">
+  <div class="studio__panel">
+    <h1>Studio</h1>
+    <p class="studio__desc">Pick screen or window, talk through your demo, then download.</p>
+
+    <div class="studio__timer" id="timer">00:00</div>
+
+    <div class="studio__actions">
+      <button type="button" class="btn btn--large" id="btnStart">Start recording</button>
+      <button type="button" class="btn btn--danger btn--large" id="btnStop" disabled>Stop & download</button>
+    </div>
+
+    <p class="studio__status" id="status">Ready when you are.</p>
+    <a class="studio__dl hidden" id="dl" download="tapestry-demo.webm">Download again</a>
+  </div>
+</main>
+
+<script src="{{ url_for('static', filename='js/studio.js') }}" defer></script>
+{% endblock %}

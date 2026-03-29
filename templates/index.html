@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Tapestry — Record demos like Loom, free{% endblock %}
+{% block body %}
+<header class="nav">
+  <a href="/" class="logo">Tapestry</a>
+  <nav>
+    <a href="/studio" class="btn btn--ghost">Open studio</a>
+    <a href="/studio" class="btn">Start recording</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">No login · No time limits · Runs in your browser</p>
+    <h1>Record product demos that <em>actually</em> ship.</h1>
+    <p class="lede">Screen + mic, unlimited length, download as WebM when you stop. Flask serves this site; your recording never touches our server.</p>
+    <div class="hero__ctas">
+      <a href="/studio" class="btn btn--large">Launch studio</a>
+      <span class="hint">Chrome or Edge recommended</span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <h3>Unlimited time</h3>
+      <p>Stop when you are done. No five-minute paywall.</p>
+    </article>
+    <article class="card">
+      <h3>Instant download</h3>
+      <p>File saves locally. Re-record as many takes as you need.</p>
+    </article>
+    <article class="card">
+      <h3>Privacy-first</h3>
+      <p>No cloud upload in this MVP — bytes stay on your machine.</p>
+    </article>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Tapestry · Course demo · Python Flask + browser APIs</p>
+</footer>
+{% endblock %}

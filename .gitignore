@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+.env
+.DS_Store
+*.mp4
+Project_Guidelines*.pdf
+.idea/
+.vscode/
+*.log
+TectonicOutputs/
