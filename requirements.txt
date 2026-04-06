@@ -1,1 +1,10 @@
+# Web studio (Flask)
 flask>=3.0.0
+
+# Desktop recorder (launch_record.py): screen + mic + mux
+opencv-python-headless>=4.8.0
+mss>=9.0.0
+numpy>=1.24.0
+sounddevice>=0.4.6
+soundfile>=0.12.1
+imageio-ffmpeg>=0.4.9

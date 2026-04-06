@@ -15,12 +15,26 @@ python app.py
 
 Open **http://127.0.0.1:8080** (studio: **http://127.0.0.1:8080/studio**). Use Chrome or Edge. **Ctrl+C** stops the server.
 
+On **macOS**, you can start the same server by double-clicking **`run_tapestry.command`** (may need `chmod +x run_tapestry.command` once).
+
+## Desktop recorder (Python-only)
+
+```bash
+pip install -r requirements.txt   # includes OpenCV, mss, mic libs, imageio-ffmpeg
+python launch_record.py           # Tkinter UI; or python launch_record.py --cli for screen-only until Ctrl+C
+```
+
+Microphone capture needs [PortAudio](https://www.portaudio.com/) (often already present on macOS; on Linux install `portaudio19-dev` or equivalent).
+
 ## Layout
 
 | Path | Role |
 |------|------|
 | `app.py` | Flask app (`/`, `/studio`) |
+| `launch_record.py` | Desktop screen + mic recorder (Tkinter / `--cli`) |
+| `run_tapestry.command` | macOS shortcut to run `python3 app.py` |
+| `report.tex` | Course report (compile to PDF for submission) |
 | `templates/` | HTML |
 | `static/` | CSS + `studio.js` (MediaRecorder) |
 
-Recording in the tab is implemented in **`static/js/studio.js`**; Flask only serves the pages.
+Recording in the browser is implemented in **`static/js/studio.js`**; Flask only serves the pages.

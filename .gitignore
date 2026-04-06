@@ -13,7 +13,5 @@ Project_Guidelines*.pdf
 *.log
 TectonicOutputs/
 
-# Kept on your machine only (not part of this repo)
-report.tex
+# LaTeX build output (keep report.tex in repo; compile locally for submission PDF)
 report.pdf
-launch_record.py
