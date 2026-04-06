@@ -4,6 +4,23 @@
 
 Flask site: home + **`/studio`** (browser screen + mic recording, download WebM).
 
+## Dependencies
+
+**Python:** 3.10+ recommended. Install everything with:
+
+```bash
+pip install -r requirements.txt
+```
+
+| Package | Required for |
+|---------|----------------|
+| `flask` | Web app (`app.py`) |
+| `opencv-python-headless`, `mss`, `numpy` | Desktop screen capture (`launch_record.py`) |
+| `sounddevice`, `soundfile` | Desktop microphone |
+| `imageio-ffmpeg` | Bundled `ffmpeg` for muxing desktop video + audio |
+
+The browser studio uses **Chrome or Edge** (standard `MediaRecorder` / `getDisplayMedia` APIs; no extra npm build). Desktop mic capture may need **PortAudio** on some systems (see below).
+
 ## Run
 
 ```bash
